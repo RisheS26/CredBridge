@@ -1,6 +1,7 @@
+
 # CredBridge
 
-CredBridge is a working local hackathon prototype for a consent-first, cash-flow-based micro-loan concept. It includes an interactive borrower dashboard, lender desk, profile create/read/update/delete, transaction simulator, simulated agent negotiation, and a floating Gemini assistant with English, Tamil, and Hindi text and speech.
+CredBridge is a cash-flow-based micro-loan concept . It includes an interactive borrower dashboard, lender desk, profile create/read/update/delete, transaction simulator, simulated agent negotiation, and a floating Gemini assistant with English, Tamil, and Hindi text and speech. Prototype made for Hackathon.
 
 ## Run the application
 
